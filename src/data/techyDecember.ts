@@ -62,15 +62,15 @@ const TRACK_IMAGES = {
   basicComputing:
     "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?q=80&w=800&auto=format&fit=crop",
   frontend:
-    "https://images.unsplash.com/photo-1535720784870-74958b94607a?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop",
   backend:
     "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop",
   dataAnalytics:
     "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop",
   mobileApp:
-    "https://images.unsplash.com/photo-1591115765372-b086060629a0?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=800&auto=format&fit=crop",
   aiAutomation:
-    "https://images.unsplash.com/photo-1573497019238-588007b04781?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop",
 } as const;
 
 export interface TechyDecemberCourse {

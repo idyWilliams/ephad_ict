@@ -32,10 +32,10 @@ export const Header = () => {
       "fixed top-0 left-0 right-0 z-50 transition-all duration-700 ease-in-out border-b border-[var(--lm-soft-line)] dark:border-[var(--dm-soft-line)]",
       scrolled ? "bg-[var(--lm-base)]/90 dark:bg-[var(--dm-base)]/90 backdrop-blur-2xl py-4" : "bg-transparent py-6"
     )}>
-      <div className="container mx-auto px-6 md:px-[10%] flex items-center justify-between">
+      <div className="w-full max-w-[1600px] mx-auto px-6 md:px-10 lg:px-14 flex items-center justify-between gap-8">
 
         {/* Brand */}
-        <Link href="/" className="flex items-center gap-4 group z-50">
+        <Link href="/" className="flex items-center gap-4 group z-50 shrink-0">
           <div className="w-28 h-12 relative flex items-center justify-center overflow-hidden group-hover:scale-105 transition-transform duration-300">
             <Image
               src="/dark_ephad_logo.png"
@@ -60,13 +60,13 @@ export const Header = () => {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-12">
+        <nav className="hidden lg:flex items-center gap-7 xl:gap-11">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
               className={cn(
-                "text-xs font-semibold tracking-[0.2em] uppercase transition-colors",
+                "text-xs font-semibold tracking-[0.2em] uppercase transition-colors whitespace-nowrap",
                 link.highlight
                   ? "text-[var(--lm-accent-secondary)] dark:text-[var(--dm-accent-secondary)] hover:text-[var(--lm-accent)] dark:hover:text-[var(--dm-accent)]"
                   : "text-[var(--lm-text-muted)] dark:text-[var(--dm-text-muted)] hover:text-[var(--lm-text-main)] dark:hover:text-[var(--dm-text-main)]"
@@ -78,14 +78,14 @@ export const Header = () => {
           <ThemeToggle />
           <Link
             href="/#register"
-            className="relative px-6 py-3 border border-[var(--lm-accent)] text-[var(--lm-accent)] dark:border-[var(--dm-accent)] dark:text-[var(--dm-accent)] text-xs font-semibold tracking-[0.2em] uppercase hover:bg-[var(--lm-accent)] hover:text-white dark:hover:bg-[var(--dm-accent)] dark:hover:text-black transition-colors"
+            className="relative px-6 py-3 border border-[var(--lm-accent)] text-[var(--lm-accent)] dark:border-[var(--dm-accent)] dark:text-[var(--dm-accent)] text-xs font-semibold tracking-[0.2em] uppercase whitespace-nowrap shrink-0 hover:bg-[var(--lm-accent)] hover:text-white dark:hover:bg-[var(--dm-accent)] dark:hover:text-black transition-colors"
           >
             Apply Now
           </Link>
         </nav>
 
         {/* Mobile Toggle */}
-        <div className="flex md:hidden items-center gap-4 z-50">
+        <div className="flex lg:hidden items-center gap-4 z-50">
           <ThemeToggle />
           <button
             className="text-[var(--lm-text-main)] dark:text-[var(--dm-text-main)] p-2"
